@@ -69,4 +69,7 @@ Desktop.ini
 docker-compose.override.yml
 
 # PostgreSQL volumes
-pg_data/ 
+pg_data/
+# Local environment and editors
+.env.*
+!.env.example
